@@ -1,0 +1,5 @@
+{
+  "name": "Morocco Reforestation Management",
+  "description": "An application to manage reforestation needs, plant stock, and allocation (péréquation) for projects in Morocco. It allows for tracking project needs, nursery stock levels, and intelligently allocating plants to meet demands.",
+  "requestFramePermissions": []
+}
